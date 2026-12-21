@@ -140,4 +140,5 @@ a {
 a:hover {
     color: #81c784;
     text-decoration: underline;
+    /* refresh language stats */
 }
